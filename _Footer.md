@@ -1,1 +1,1 @@
-[Document Locator](https://www.documentlocator.com/)
+[Document Locator](https://www.documentlocator.com/resources/document-management-faqs/)
